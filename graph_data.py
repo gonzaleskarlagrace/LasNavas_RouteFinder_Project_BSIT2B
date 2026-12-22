@@ -1,5 +1,6 @@
-# Las Navas (poblacion) road graph. Weights are distances in meters.
+# Gonzales, Karla Grace
 
+# Las Navas Poblacion road graph. Weights are distances in meters.
 # Each road is listed once; the graph below is built two-way automatically.
 ROADS = [
     ("D' Turbanada Transport", "Kagang's Hometel", 20),
@@ -31,9 +32,8 @@ ROADS = [
     ("Police Station", "John Dry Goods Store", 180),
 ]
 
-# Isolated node: no road connects it to the poblacion because the hanging
-# bridge is still under construction (reachable only by boat, which this
-# road-only graph does not model). Used for the "no route exists" test.
+# Isolated node: no road connects it to the poblacion because the hanging bridge is still under construction (reachable only by boat, which this road-only graph does not model). Used for the "no route exists" test.
+
 ISOLATED = ["Brgy. Lumalaog"]
 
 
