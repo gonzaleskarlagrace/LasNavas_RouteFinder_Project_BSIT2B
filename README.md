@@ -47,10 +47,10 @@ Select 5 to run the required test cases, or 1–4 to list locations and search m
 [A* (No-Route Test)] No route exists from 'Las Navas Public Market' to 'Brgy. Lumalaog'.
 ```
 ## Contributions
-Member 1 — Gonzales, Karla Grace (Map & Graph Architect): Built the Las Navas poblacion road graph and Brgy. Lumalaog isolated node.
+Member 1 — Gonzales, Karla Grace (Map & Graph Architect, Overall Testing): Built the Las Navas poblacion road graph and Brgy. Lumalaog isolated node. Test overall code functions.
 
 Member 2 — Ortecio, Zangilaine (Algorithm Engineer A): Implemented dijkstra.
 
 Member 3 — De Leon, Aleah Jean (Algorithm Engineer B): Implemented astar.
 
-Member 4 — Ferreras, Jordin Princess (Console UI, Testing & Docs Lead): Integrated the modules, built main.py validation and menu, ran the required tests, and wrote README.md.
+Member 4 — Ferreras, Jordin Princess (Console UI & Docs Lead): Integrated the modules, built main.py validation and menu, ran the required tests, and wrote README.md.
